@@ -15,6 +15,28 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
-## OUTPUT
+```python
+class Fish:
+    def type(self):
+        print("fish")
 
-## RESULT
+class Shark(Fish):
+    def type(self):
+        print("shark")
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+
+for animal in (obj_goldfish, obj_hammerhead):
+    animal.type()
+```
+
+## Output
+
+```text
+fish
+shark
+```
+
+## Result
+Thus, the Python program demonstrating class inheritance and method overriding using the Fish and Shark classes has been executed successfully, and the expected output is verified.
